@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spacecraft Status - APEX-7</title>
+    <link rel="stylesheet" href="../styles/style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <h1>🚀 APEX-7 Command Center</h1>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="../index.html" class="nav-link">Home</a></li>
+          <li>
+            <a href="spacecraft-status.html" class="nav-link active"
+              >Spacecraft Status</a
+            >
+          </li>
+          <li><a href="crew.html" class="nav-link">Crew</a></li>
+          <li><a href="systems.html" class="nav-link">Systems</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main class="status-page">
+      <h1>Real-Time Spacecraft Status</h1>
+
+      <section class="status-grid">
+        <div class="status-panel">
+          <h3>Current Location</h3>
+          <div class="status-content">
+            <p><strong>Coordinates:</strong> 18.36° RA, +69.63° Dec</p>
+            <p><strong>Distance from Earth:</strong> 18.2 Light Years</p>
+            <p><strong>Altitude:</strong> 450 km above Sigma Draconis IV</p>
+          </div>
+        </div>
+
+        <div class="status-panel">
+          <h3>Fuel Level</h3>
+          <div class="status-content">
+            <div class="progress-bar">
+              <div class="progress" style="width: 78%"></div>
+            </div>
+            <p>78% - 2,847 Liters Remaining</p>
+          </div>
+        </div>
+
+        <div class="status-panel">
+          <h3>Hull Integrity</h3>
+          <div class="status-content">
+            <div class="progress-bar">
+              <div class="progress healthy" style="width: 98%"></div>
+            </div>
+            <p>98% - Optimal Condition</p>
+          </div>
+        </div>
+
+        <div class="status-panel">
+          <h3>Power Core</h3>
+          <div class="status-content">
+            <div class="progress-bar">
+              <div class="progress" style="width: 92%"></div>
+            </div>
+            <p>92% - Stable Output</p>
+          </div>
+        </div>
+
+        <div class="status-panel">
+          <h3>Temperature Control</h3>
+          <div class="status-content">
+            <div class="led-indicator healthy"></div>
+            <p>Status: <strong>NOMINAL</strong></p>
+            <p>Interior: 21°C | Exterior: -157°C</p>
+          </div>
+        </div>
+
+        <div class="status-panel">
+          <h3>Oxygen Levels</h3>
+          <div class="status-content">
+            <div class="progress-bar">
+              <div class="progress healthy" style="width: 96%"></div>
+            </div>
+            <p>96% - Excellent Quality</p>
+          </div>
+        </div>
+
+        <div class="status-panel">
+          <h3>Radiation Shielding</h3>
+          <div class="status-content">
+            <div class="progress-bar">
+              <div class="progress healthy" style="width: 99%"></div>
+            </div>
+            <p>99% - Maximum Protection</p>
+          </div>
+        </div>
+
+        <div class="status-panel">
+          <h3>Communication Signal</h3>
+          <div class="status-content">
+            <div class="signal-bars">
+              <div class="bar active"></div>
+              <div class="bar active"></div>
+              <div class="bar active"></div>
+              <div class="bar"></div>
+              <div class="bar"></div>
+            </div>
+            <p>Signal Strength: 3/5</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="alerts-section">
+        <h2>System Alerts</h2>
+        <div class="alert-list">
+          <div class="alert alert-info">
+            <span class="alert-icon">ℹ️</span>
+            <p>Routine maintenance scheduled for Drive Core - Day 45</p>
+          </div>
+          <div class="alert alert-success">
+            <span class="alert-icon">✓</span>
+            <p>All primary systems operating within normal parameters</p>
+          </div>
+          <div class="alert alert-warning">
+            <span class="alert-icon">⚠️</span>
+            <p>
+              Micrometeorite impact detected on starboard hull panel - No
+              structural damage
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <div class="back-button">
+        <a href="../index.html" class="btn btn-outline">← RETURN TO HOME</a>
+      </div>
+    </main>
+
+    <footer>
+      <p>бананов шейк</p>
+      <p>&copy; 2024 APEX-7 Spacecraft Command Center. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
